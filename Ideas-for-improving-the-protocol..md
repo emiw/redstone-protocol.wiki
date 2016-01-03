@@ -1,0 +1,3 @@
+As mentioned in the README, the protocol was implemented hastily by @ariporad. There are many possible ways it could be improved. Here's a few ideas I've had:
+
+1. Get rid of `encodeURIComponent`. I originally used it because: 1) It was easy, 2) I (no clue why) assumed that it would be efficient because it was built in), and 3) It could never output a `:` or `;` (which I used to separate the parts of packets).
